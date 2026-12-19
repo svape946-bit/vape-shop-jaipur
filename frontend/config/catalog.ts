@@ -11,17 +11,10 @@ export type ProductCategory =
 
 export interface HeroSlide {
   id: string;
-  eyebrow: string;
-  title: string;
-  subtitle: string;
-  ctaLabel: string;
   ctaHref: string;
-  secondaryLabel: string;
-  secondaryHref: string;
   desktopImageSrc: string;
   mobileImageSrc: string;
   imageAlt: string;
-  badgeText: string;
 }
 
 export interface NeighborhoodItem {
@@ -61,48 +54,24 @@ export interface FaqItem {
 export const heroSlides: HeroSlide[] = [
   {
     id: "jaipur-express",
-    eyebrow: "JAIPUR SAME-DAY EXPRESS DISPATCH",
-    title: "Authentic Vapes & Pod Kits Delivered Across Jaipur",
-    subtitle:
-      "100% genuine QR-verified devices, sealed factory packaging, and rapid 30–60 minute doorstep delivery across Malviya Nagar, C-Scheme, Vaishali Nagar, and Mansarovar.",
-    ctaLabel: "Explore Catalog",
     ctaHref: "#products",
-    secondaryLabel: "Check Delivery Zones",
-    secondaryHref: "#locations",
     desktopImageSrc: "/jaipur-sunset-vape-showcase.webp",
     mobileImageSrc: "/premium-vaping-in-jaipur-mobile.webp",
     imageAlt: "Vape Shop Jaipur — Sunset Vape Showcase & Same-Day Express Delivery",
-    badgeText: "Banner 1",
   },
   {
     id: "verified-brands",
-    eyebrow: "SCRATCH & SCAN QR AUTHENTICITY",
-    title: "Elf Bar, Lost Mary, Caliburn & Vaporesso In Stock",
-    subtitle:
-      "Every device carries an official manufacturer scratch-off security hologram so you can verify authenticity on the brand portal before opening.",
-    ctaLabel: "View Top Brands",
     ctaHref: "#brands",
-    secondaryLabel: "How Verification Works",
-    secondaryHref: "#why-us",
     desktopImageSrc: "/premium-vaping-essentials-showcase.webp",
     mobileImageSrc: "/premium-vaping-essentials-mobile.webp",
     imageAlt: "Vape Shop Jaipur — Premium Vaping Essentials Showcase",
-    badgeText: "Banner 2",
   },
   {
     id: "voopoo-showcase",
-    eyebrow: "PLAIN TAMPER-EVIDENT PARCELS",
-    title: "Premium VOOPOO & Pod Systems — 100% Discreet Delivery",
-    subtitle:
-      "Plain unbranded outer packaging with tamper-evident seals and live rider coordination from dispatch to your doorstep in Jaipur.",
-    ctaLabel: "Order / Enquire Now",
     ctaHref: "#contact",
-    secondaryLabel: "Read FAQs",
-    secondaryHref: "#faq",
     desktopImageSrc: "/premium-voopoo-vaping-showcase.webp",
     mobileImageSrc: "/voopoo-premium-vape-mobile.webp",
     imageAlt: "Vape Shop Jaipur — Premium VOOPOO Vaping Showcase",
-    badgeText: "Banner 3",
   },
 ];
 
@@ -511,16 +480,6 @@ export const footerData = {
     "Leak-Proof Refillable Pod Cartridges",
     "Adult Starter Vape Kits",
     "Dual Flavor & Boost Mode Devices",
-  ],
-  jaipurHubs: [
-    "Vape Delivery Malviya Nagar",
-    "Vape Shop C-Scheme & MI Road",
-    "Vape Delivery Vaishali Nagar",
-    "Vape Store Mansarovar & Gopalpura",
-    "Vape Shop Raja Park & Tilak Nagar",
-    "Same-Day Delivery Tonk Road",
-    "Vape Delivery Bani Park & Civil Lines",
-    "Vape Delivery Jagatpura & Sitapura",
   ],
   trendingSearches: [
     "Vape Shop Jaipur",
