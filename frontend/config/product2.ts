@@ -13,7 +13,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "5000 Puffs • USB-C Rechargeable • Dual Coil",
     flavorHighlight: "Grape Energy",
     description: "Authentic Elfbar BC5000 Disposable Vape in Grape Energy flavor with scannable QR verification and same-day Jaipur dispatch.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/1.webp",
   },
   {
     id: "nasty-bolt-50k-hyper-puff-p2",
@@ -27,7 +27,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "50,000 Puffs • Hyper Puff Boost Mode • USB-C",
     flavorHighlight: "Hyper Puff Series",
     description: "Nasty Bolt 50K Hyper Puff Disposable Vape built for long-lasting flavor and adjustable airflow.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/2.webp",
   },
   {
     id: "lost-mary-mt35000-turbo-pineapple-lime-p2",
@@ -41,7 +41,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "35,000 Puffs • Turbo Mode • Smart Display",
     flavorHighlight: "Pineapple Lime",
     description: "Lost Mary MT35000 Turbo in Pineapple Lime with dynamic screen and fast Jaipur delivery.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/3.webp",
   },
   {
     id: "iget-10000-puffs-disposable-p2",
@@ -55,7 +55,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "10,000 Puffs • Mesh Coil • Sealed Box",
     flavorHighlight: "Assorted Flavors",
     description: "Original iGET 10000 Puffs Disposable Pod Device with scratch-off verification seal.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/4.webp",
   },
   {
     id: "geekvape-b60-aegis-boost-2-p2",
@@ -69,7 +69,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "60W Output • 2000mAh • IP68 Tri-Proof",
     flavorHighlight: "Aegis Boost 2 Kit",
     description: "Geekvape B60 Aegis Boost 2 60W Pod Mod Kit with leak-proof top airflow and B-Series coils.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/5.webp",
   },
   {
     id: "lost-mary-bm6000-power-display-p2",
@@ -83,7 +83,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "6000 Puffs • Power Display Screen • USB-C",
     flavorHighlight: "BM6000 Series",
     description: "Lost Mary BM6000 Disposable Vape featuring a built-in power display screen and compact form factor.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/6.webp",
   },
   {
     id: "elfbar-af5000-rechargeable-p2",
@@ -97,7 +97,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "5000 Puffs • USB-C Rechargeable • QUAQ Mesh",
     flavorHighlight: "AF5000 Series",
     description: "Elfbar AF5000 Rechargeable Disposable Vape with QUAQ mesh coil technology.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/7.webp",
   },
   {
     id: "voopoo-drag-vmate-gift-set-p2",
@@ -111,7 +111,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "Dual Device Gift Set • Drag + VMATE Pod",
     flavorHighlight: "Limited Edition Set",
     description: "VOOPOO Drag & VMATE Pod Limited Edition Dual Device Gift Set, factory sealed.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/8.webp",
   },
   {
     id: "voopoo-argus-top-fill-cartridge-v2-p2",
@@ -125,7 +125,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "3ml Capacity • 0.7Ω • Pack of 3",
     flavorHighlight: "Top Fill V2",
     description: "Original VOOPOO Argus Top Fill Pod Cartridge V2 (Pack of 3) for leak-free refills.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/9.webp",
   },
   {
     id: "voopoo-argus-g2-mini-double-pack-p2",
@@ -139,7 +139,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "1200mAh • 30W Max • Value Double Pack",
     flavorHighlight: "Argus G2 Mini",
     description: "VOOPOO Argus G2 Mini Pod Kit Special Value Double Pack with smooth airflow control.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/10.webp",
   },
   {
     id: "uwell-caliburn-g4-mini-p2",
@@ -153,7 +153,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "Compact Pod Kit • Pro-FOCS Flavor Tech",
     flavorHighlight: "G4 Mini",
     description: "Uwell Caliburn G4 Mini Pod System Kit combining pocket portability with crisp pod flavor.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/11.webp",
   },
   {
     id: "uwell-caliburn-g5-koko-p2",
@@ -167,7 +167,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "1600mAh Battery • LED Full Screen • USB-C",
     flavorHighlight: "G5 KOKO",
     description: "Uwell Caliburn G5 KOKO Pod System with 1600mAh battery and full LED screen.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/12.webp",
   },
   {
     id: "uwell-caliburn-g3-pro-35w-p2",
@@ -181,7 +181,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "35W Output • Dynamic UI • G3 Pod Compatible",
     flavorHighlight: "G3 Pro 35W",
     description: "Uwell Caliburn G3 Pro 35W Pod System with full-screen dynamic UI and adjustable airflow.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/13.webp",
   },
   {
     id: "uwell-caliburn-g3-25w-p2",
@@ -195,7 +195,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "25W Output • 900mAh • OLED Screen",
     flavorHighlight: "Caliburn G3",
     description: "Uwell Caliburn G3 Pod Kit with 25W output, 900mAh battery, and OLED screen.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/14.webp",
   },
   {
     id: "bang-box-30000-led-boost-p2",
@@ -209,7 +209,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "30,000 Puffs • LED Smart Display • Boost Mode",
     flavorHighlight: "30K Boost Edition",
     description: "Bang Box 30000 Puffs Disposable Vape with LED smart display and Boost mode.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/15.webp",
   },
   {
     id: "uwell-caliburn-classic-p2",
@@ -223,7 +223,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "Original Classic Edition • Refillable Pod",
     flavorHighlight: "Classic Edition",
     description: "Uwell Caliburn Classic Pod System Kit Original Edition with reliable draw activation.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/16.webp",
   },
   {
     id: "vaporesso-gtx-one-pro-40w-p2",
@@ -237,7 +237,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "40W Max • GTX Tank • USB-C Fast Charge",
     flavorHighlight: "GTX ONE Pro",
     description: "Vaporesso GTX ONE Pro 40W Starter Kit paired with the GTX Tank for rich MTL/RDL vaping.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/17.webp",
   },
   {
     id: "bang-box-30k-double-flavour-p2",
@@ -251,7 +251,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "30,000 Puffs • Dual Switch Double Flavour",
     flavorHighlight: "Dual Flavor Switch",
     description: "Bang Box 30K Puffs Double Flavour Disposable Vape with dual flavor switching.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/18.webp",
   },
   {
     id: "vaporesso-armour-g-80w-p2",
@@ -265,7 +265,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "80W Pod Mod • Built-in Battery • GTX Coils",
     flavorHighlight: "Armour G 80W",
     description: "Vaporesso Armour G 80W Pod Mod Kit with rugged grip and high-output performance.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/19.webp",
   },
   {
     id: "smok-priv-n19-30w-p2",
@@ -279,7 +279,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "30W • 1200mAh • Nord Dual Coil",
     flavorHighlight: "Priv N19 Kit",
     description: "SMOK Priv N19 30W Starter Kit with 1200mAh internal battery and Nord dual coil support.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/20.webp",
   },
   {
     id: "vaporesso-xros-3-mini-p2",
@@ -293,7 +293,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "1000mAh • COREX Heating • SSS Leak-Resistant",
     flavorHighlight: "XROS 3 Mini",
     description: "Vaporesso XROS 3 Mini Pod System Kit with 1000mAh battery and COREX pod technology.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/21.webp",
   },
   {
     id: "pod-salt-classic-tobacco-30ml-p2",
@@ -307,7 +307,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "30ml Nic Salt • Classic Tobacco • UK Blend",
     flavorHighlight: "Classic Tobacco",
     description: "Pod Salt Hit The Spot Classic Tobacco 30ml nicotine salt e-liquid for smooth MTL pods.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/22.webp",
   },
   {
     id: "vaporesso-gtx-one-40w-p2",
@@ -321,7 +321,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "40W • 2000mAh • GTX Coil Platform",
     flavorHighlight: "Full Colour Edition",
     description: "Vaporesso GTX ONE 40W Starter Kit Full Colour Edition with adjustable airflow.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/23.webp",
   },
   {
     id: "uwell-caliburn-g3-pro-colors-p2",
@@ -335,7 +335,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "35W • Dynamic Screen • Emerald / Gold / Rose Pink",
     flavorHighlight: "Emerald, Gold, Rose Pink",
     description: "Uwell Caliburn G3 Pro Colors Edition available in Emerald, Gold, and Rose Pink finishes.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/24.webp",
   },
   {
     id: "nasty-bolt-50k-twin-flavors-p2",
@@ -349,7 +349,7 @@ export const product2Catalog: ProductItem[] = [
     specs: "50,000 Puffs • Twin Flavors • USB-C",
     flavorHighlight: "Watermelon & Blueberry Ice",
     description: "Nasty Bolt 50K Hyper Puff Twin Flavors Edition combining Watermelon and Blueberry Ice.",
-    imageSrc: "/product2/.webp",
+    imageSrc: "/product2/25.webp",
   },
   {
     id: "ebcreate-bc5000-us-edition-p2",

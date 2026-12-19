@@ -105,7 +105,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Blueberry Raspberry Ice",
     description:
       "Factory-sealed IGET Move B50000 in Blueberry Raspberry Ice with scannable authenticity QR code and same-day discreet Jaipur delivery.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/1.webp",
   },
   {
     id: "elfbar-ice-king-40k-puffs",
@@ -119,7 +119,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Blue Razz / Miami Mint",
     description:
       "Original ELFBAR Ice King 40K disposable vape featuring adjustable cooling levels and rich Blue Razz / Miami Mint flavor output.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/2.webp",
   },
   {
     id: "iget-move-b50000-cherry-berry-ice",
@@ -133,7 +133,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Cherry Berry Ice",
     description:
       "Genuine IGET Move B50000 Cherry Berry Ice delivering bold berry notes with a crisp cooling finish and QR verification.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/3.webp",
   },
   {
     id: "iget-b5000-blueberry-ice-40k",
@@ -147,7 +147,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Blueberry Ice",
     description:
       "IGET B5000 Blueberry Ice equipped with a clear digital display for battery and e-liquid tracking, sealed with manufacturer QR verification.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/4.webp",
   },
   {
     id: "iget-move-b50000-2in1-strawberry-kiwi-watermelon",
@@ -161,7 +161,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Strawberry Kiwi & Watermelon",
     description:
       "Switch effortlessly between Strawberry Kiwi and Watermelon in one IGET Move B50000 2-in-1 device, available for 30–60 min Jaipur dispatch.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/5.webp",
   },
   {
     id: "elfbar-raya-d1-blue-razz-ice",
@@ -175,7 +175,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Blue Razz Ice",
     description:
       "Sleek ELFBAR Raya D1 in Blue Razz Ice offering smooth draw-activated performance and verifiable scratch-off hologram seal.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/6.webp",
   },
   {
     id: "iget-move-b50000-2in1-original-blue-monster",
@@ -189,7 +189,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Original & Blue Monster",
     description:
       "Dual-flavor IGET Move B50000 pairing Original and Blue Monster profiles with consistent mesh coil vapor.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/7.webp",
   },
   {
     id: "iget-b5000-strawberry-raspberry",
@@ -203,7 +203,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Strawberry Raspberry",
     description:
       "Authentic IGET B5000 Strawberry Raspberry combining sweet strawberry and tart raspberry notes in a factory-sealed box.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/8.webp",
   },
   {
     id: "iqos-iluma-i-prime-heated-tobacco-kit",
@@ -217,7 +217,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Flagship Prime Edition",
     description:
       "Premium IQOS ILUMA i Prime heated tobacco device featuring bladeless Smartcore Induction heating, touch screen, and pause mode.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/9.webp",
   },
   {
     id: "iqos-iluma-i-one-slate-blue-kit",
@@ -231,7 +231,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Slate Blue Finish",
     description:
       "Compact IQOS ILUMA i One Slate Blue all-in-one heated tobacco kit with fast USB-C charging and bladeless induction heating.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/10.webp",
   },
   {
     id: "elfbar-raya-d3-pro-30k-black-gold",
@@ -245,7 +245,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Black Gold Edition",
     description:
       "ELFBAR Raya D3 Pro 30K Black Gold Edition with adjustable Lite/Smooth/Turbo modes and digital display.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/11.webp",
   },
   {
     id: "elfbar-raya-d3-25k-puffs-flavor-showcase",
@@ -259,7 +259,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Assorted Popular Flavors",
     description:
       "Authentic ELFBAR Raya D3 25K Puffs available across multiple fruit and ice flavor profiles with same-day Jaipur delivery.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/12.webp",
   },
   {
     id: "elfbar-ice-king-40k-fruit-edition",
@@ -273,7 +273,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Fruit Edition Series",
     description:
       "ELFBAR Ice King 40K Fruit Edition delivering crisp fruit blends with customizable ice intensity.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/13.webp",
   },
   {
     id: "elfbar-raya-sobo-40k-puffs-gold-edition",
@@ -287,7 +287,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Gold Edition",
     description:
       "ELFBAR Raya Sobo 40K Puffs Gold Edition built for extended longevity, steady flavor delivery, and quick USB-C recharge.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/14.webp",
   },
   {
     id: "elfbar-ice-king-40k-summer-edition",
@@ -301,7 +301,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Summer Edition",
     description:
       "ELFBAR Ice King 40K Summer Edition featuring refreshing summer blends and multi-level cooling control.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/15.webp",
   },
   {
     id: "iqos-iluma-i-one-neon-multi-color",
@@ -315,7 +315,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Neon Multi-Color Edition",
     description:
       "Limited Neon Multi-Color Edition of the IQOS ILUMA i One heated tobacco kit with clean bladeless induction technology.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/16.webp",
   },
   {
     id: "iqos-iluma-i-one-moss-green",
@@ -329,7 +329,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Moss Green Edition",
     description:
       "IQOS ILUMA i One Moss Green Edition in a sleek matte finish, delivered in discreet sealed packaging across Jaipur.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/17.webp",
   },
   {
     id: "pro-tube-60w-refillable-vape-pen-kit",
@@ -343,7 +343,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Refillable Starter Kit",
     description:
       "Durable Pro Tube 60W Refillable Vape Pen Kit designed for both flavor clarity and dense vapor with replaceable mesh coils.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/18.webp",
   },
   {
     id: "vgod-cubano-black-tobacco-60w-kit",
@@ -357,7 +357,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Cubano Black Tobacco",
     description:
       "Complete combo featuring a 60W refillable kit paired with 30ml VGOD Cubano Black Tobacco nicotine salt e-liquid.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/19.webp",
   },
   {
     id: "vgod-cubano-black-tobacco-50w-ice-kit",
@@ -371,7 +371,7 @@ export const catalogProducts: ProductItem[] = [
     flavorHighlight: "Cubano Black Tobacco Ice",
     description:
       "50W starter kit bundled with 30ml VGOD Cubano Black Tobacco Ice nicotine salt for a smooth, cool tobacco draw.",
-    imageSrc: "/product/.webp",
+    imageSrc: "/product/20.webp",
   },
   ...product2Catalog,
 ];
