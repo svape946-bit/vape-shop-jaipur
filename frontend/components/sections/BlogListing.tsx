@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { ArrowRight, CheckCircle2, Search } from "lucide-react";
 import { blogPosts, type BlogCategory } from "@/config/pages-data";
 
@@ -15,9 +16,6 @@ const blogCategories: BlogCategory[] = [
 export function BlogListing() {
   const [selectedCategory, setSelectedCategory] = useState<BlogCategory>("All");
   const [searchQuery, setSearchQuery] = useState("");
-  const [expandedId, setExpandedId] = useState<string | null>(
-    blogPosts[0]?.id ?? null
-  );
 
   const filteredPosts = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -103,68 +101,62 @@ export function BlogListing() {
         </div>
       ) : (
         <div className="mt-8 space-y-5">
-          {filteredPosts.map((post) => {
-            const isExpanded = expandedId === post.id;
-            return (
-              <article
-                key={post.id}
-                className={`rounded-2xl border bg-white p-6 transition ${
-                  isExpanded
-                    ? "border-[#097883] shadow-sm"
-                    : "border-slate-200 hover:border-[#097883]/60"
-                }`}
-              >
-                <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
-                  <span>{post.date}</span>
-                  <span aria-hidden="true">&bull;</span>
-                  <span>{post.readTime}</span>
-                  <span aria-hidden="true">&bull;</span>
-                  <span className="font-bold text-[#097883]">
-                    {post.category}
-                  </span>
-                </div>
+          {filteredPosts.map((post, idx) => (
+            <article
+              key={post.id}
+              className="rounded-2xl border border-slate-200 bg-white p-6 transition hover:border-[#097883] hover:shadow-sm"
+            >
+              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+                <span>{post.date}</span>
+                <span aria-hidden="true">&bull;</span>
+                <span>{post.readTime}</span>
+                <span aria-hidden="true">&bull;</span>
+                <span className="font-bold text-[#097883]">
+                  {post.category}
+                </span>
+              </div>
 
-                <h2 className="mt-2 text-xl font-extrabold text-[#097883] sm:text-2xl">
+              <h2 className="mt-2 text-xl font-extrabold text-slate-900 sm:text-2xl">
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="transition hover:text-[#097883]"
+                >
                   {post.title}
-                </h2>
+                </Link>
+              </h2>
 
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
-                  {post.excerpt}
-                </p>
+              <p className="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+                {post.excerpt}
+              </p>
 
-                {isExpanded && (
-                  <ul className="mt-4 space-y-2 rounded-xl border border-[#097883]/20 bg-[#f2fbfb] p-4">
-                    {post.highlights.map((point) => (
-                      <li
-                        key={point}
-                        className="flex items-start gap-2 text-xs leading-relaxed text-slate-700 sm:text-sm"
-                      >
-                        <CheckCircle2
-                          className="mt-0.5 h-4 w-4 shrink-0 text-[#097883]"
-                          aria-hidden="true"
-                        />
-                        <span>{point}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
+              {idx === 0 && (
+                <ul className="mt-4 space-y-2 rounded-xl border border-[#097883]/20 bg-[#f2fbfb] p-4">
+                  {post.highlights.map((point) => (
+                    <li
+                      key={point}
+                      className="flex items-start gap-2 text-xs leading-relaxed text-slate-700 sm:text-sm"
+                    >
+                      <CheckCircle2
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#097883]"
+                        aria-hidden="true"
+                      />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
 
-                <div className="mt-4">
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setExpandedId(isExpanded ? null : post.id)
-                    }
-                    aria-expanded={isExpanded}
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#097883] underline-offset-4 hover:underline"
-                  >
-                    <span>{isExpanded ? "Hide guide" : "Read guide"}</span>
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </button>
-                </div>
-              </article>
-            );
-          })}
+              <div className="mt-4">
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#097883] underline-offset-4 hover:underline"
+                >
+                  <span>Read guide</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </article>
+          ))}
         </div>
       )}
     </>

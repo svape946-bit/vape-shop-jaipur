@@ -6,6 +6,7 @@ import { AboutSection } from "@/components/sections/AboutSection";
 import { WhyChooseUsSection } from "@/components/sections/WhyChooseUsSection";
 import { DeliveryHubsSection } from "@/components/sections/DeliveryHubsSection";
 import { FaqSection } from "@/components/sections/FaqSection";
+import { BlogHighlightsSection } from "@/components/sections/BlogHighlightsSection";
 import { ReviewsSection } from "@/components/sections/ReviewsSection";
 import { Footer } from "@/components/sections/Footer";
 
@@ -21,6 +22,7 @@ export default function HomePage() {
         <WhyChooseUsSection />
         <DeliveryHubsSection />
         <FaqSection />
+        <BlogHighlightsSection />
         <ReviewsSection />
       </main>
       <Footer />

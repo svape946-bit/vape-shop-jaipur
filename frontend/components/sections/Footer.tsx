@@ -15,6 +15,21 @@ const footerHubLinks: { label: string; href: string }[] = [
   { label: "All 210+ Jaipur Delivery Areas", href: "/locations" },
 ];
 
+const trendingTagLinks: { label: string; href: string }[] = [
+  { label: "Vape Shop Jaipur", href: "/" },
+  { label: "Buy Vapes Online Jaipur", href: "/#products" },
+  { label: "Same Day Vape Delivery Jaipur", href: "/locations" },
+  { label: "Elf Bar BC5000 Jaipur", href: "/products/elfbar-bc5000-grape-energy-p2" },
+  { label: "Uwell Caliburn Pod Kit Jaipur", href: "/products/uwell-caliburn-g3-pro-35w-p2" },
+  { label: "Lost Mary 35000 Puffs Jaipur", href: "/products/lost-mary-mt35000-turbo-pineapple-lime-p2" },
+  { label: "Vaporesso XROS Jaipur", href: "/products/vaporesso-xros-5-pod-kit-p2" },
+  { label: "Jaipur Vape Buying Guides", href: "/blog" },
+  { label: "Vape Shop Malviya Nagar", href: "/locations/malviya-nagar" },
+  { label: "Vape Delivery Vaishali Nagar", href: "/locations/vaishali-nagar" },
+  { label: "Authentic E-Liquids Jaipur", href: "/blog/nicotine-salt-e-liquids-guide" },
+  { label: "QR Authenticity Guide", href: "/blog/verify-original-vape-qr-code-jaipur" },
+];
+
 export function Footer() {
   return (
     <footer className="bg-[#071f24] text-slate-300">
@@ -139,14 +154,14 @@ export function Footer() {
             <span className="text-[#3fd0de]">100% AUTHENTIC STOCK</span>
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
-            {footerData.trendingSearches.map((tag) => (
-              <a
-                key={tag}
-                href="#products"
+            {trendingTagLinks.map((tag) => (
+              <Link
+                key={tag.label}
+                href={tag.href}
                 className="rounded-lg border border-[#097883]/30 bg-[#0b2b31] px-3 py-1.5 text-[11px] font-medium text-slate-200 transition hover:border-[#3fd0de] hover:text-white"
               >
-                {tag}
-              </a>
+                {tag.label}
+              </Link>
             ))}
           </div>
         </div>

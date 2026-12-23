@@ -1,11 +1,12 @@
 import type {
   FAQPage,
   Graph,
+  ItemList,
   Organization,
   WebPage,
   WebSite,
 } from "schema-dts";
-import { faqItems } from "@/config/catalog";
+import { catalogProducts, faqItems } from "@/config/catalog";
 import { siteConfig, siteUrl } from "@/config/seo";
 
 export function JsonLd() {
@@ -67,9 +68,22 @@ export function JsonLd() {
     })),
   };
 
+  const itemList: ItemList = {
+    "@type": "ItemList",
+    "@id": `${siteUrl}/#catalog`,
+    name: "Vape Shop Jaipur Trending Products",
+    numberOfItems: catalogProducts.length,
+    itemListElement: catalogProducts.slice(0, 20).map((product, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: product.name,
+      url: `${siteUrl}/products/${product.id}`,
+    })),
+  };
+
   const graph: Graph = {
     "@context": "https://schema.org",
-    "@graph": [organization, website, webpage, faqPage],
+    "@graph": [organization, website, webpage, faqPage, itemList],
   };
 
   const safeJson = JSON.stringify(graph).replace(/</g, "\\u003c");

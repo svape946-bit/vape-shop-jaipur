@@ -41,19 +41,19 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${product.name} — ${product.price} | Vape Shop Jaipur`,
-    description: `${product.description} Price: ${product.price}. Same-day 30–60 minute discreet delivery across Jaipur.`,
+    title: `${product.name} Price in Jaipur (${product.price}) | Vape Shop Jaipur`,
+    description: `Buy ${product.name} in Jaipur at ${product.price}. ${product.description} Same-day 30–60 minute discreet delivery across Jaipur.`,
     alternates: {
       canonical: `/products/${product.id}`,
     },
     openGraph: {
-      title: `${product.name} — ${product.price} | Vape Shop Jaipur`,
+      title: `${product.name} Price in Jaipur (${product.price}) | Vape Shop Jaipur`,
       description: product.description,
       url: `/products/${product.id}`,
       images: [
         {
           url: product.imageSrc,
-          alt: product.name,
+          alt: `${product.name} — ${product.brand} at Vape Shop Jaipur`,
         },
       ],
     },
@@ -78,6 +78,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
     "@type": "Product",
     "@id": `${productUrl}#product`,
     name: product.name,
+    sku: product.id,
     description: product.description,
     image: `${siteUrl}${product.imageSrc}`,
     brand: {
@@ -90,8 +91,14 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
       url: productUrl,
       priceCurrency: "INR",
       price: product.numericPrice,
+      priceValidUntil: "2026-12-31",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      seller: {
+        "@type": "Organization",
+        "@id": `${siteUrl}/#organization`,
+        name: siteConfig.brandName,
+      },
     },
   };
 
@@ -196,6 +203,11 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 {product.originalPrice && (
                   <span className="text-lg font-semibold text-slate-400 line-through">
                     {product.originalPrice}
+                  </span>
+                )}
+                {product.tag.startsWith("Save") && (
+                  <span className="inline-flex items-center rounded-full bg-[#e6f4f5] px-3 py-1 text-xs font-bold text-[#097883]">
+                    {product.tag}
                   </span>
                 )}
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700">

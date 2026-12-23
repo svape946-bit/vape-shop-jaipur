@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { catalogProducts } from "@/config/catalog";
 import { jaipurLocationPages } from "@/config/locations-200";
+import { blogPosts } from "@/config/pages-data";
 import { siteUrl } from "@/config/seo";
 
 export const dynamic = "force-static";
@@ -20,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: `${siteUrl}/blog`,
       changeFrequency: "weekly",
-      priority: 0.8,
+      priority: 0.85,
     },
     {
       url: `${siteUrl}/contact`,
@@ -28,6 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
   ];
+
+  const blogRoutes: MetadataRoute.Sitemap = blogPosts.map((post) => ({
+    url: `${siteUrl}/blog/${post.slug}`,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
 
   const productRoutes: MetadataRoute.Sitemap = catalogProducts.map(
     (product) => ({
@@ -45,5 +52,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  return [...staticRoutes, ...productRoutes, ...locationRoutes];
+  return [...staticRoutes, ...blogRoutes, ...productRoutes, ...locationRoutes];
 }

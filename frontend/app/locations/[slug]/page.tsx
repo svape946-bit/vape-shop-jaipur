@@ -195,10 +195,20 @@ export default async function LocationDetailPage({
                   Looking for 100% authentic, QR-verified disposable vapes,
                   pod systems, or heated tobacco kits in{" "}
                   <strong className="text-slate-900">{loc.name}</strong> (
-                  {loc.zone}, Jaipur – {loc.pincode})? Vape Shop Jaipur
+                  {loc.zone}, Jaipur – {loc.pincode})?{" "}
+                  <Link href="/" className="font-semibold text-[#097883] hover:underline">
+                    Vape Shop Jaipur
+                  </Link>{" "}
                   dispatches sealed factory stock in plain tamper-evident
                   packaging with an estimated doorstep arrival of{" "}
-                  <strong className="text-[#097883]">{loc.eta}</strong>.
+                  <strong className="text-[#097883]">{loc.eta}</strong>. See our{" "}
+                  <Link
+                    href="/blog/verify-original-vape-qr-code-jaipur"
+                    className="font-semibold text-[#097883] hover:underline"
+                  >
+                    QR authenticity check guide
+                  </Link>{" "}
+                  before ordering.
                 </p>
 
                 <div className="mt-6 flex flex-wrap items-center gap-3">
